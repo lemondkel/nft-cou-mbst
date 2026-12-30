@@ -1,0 +1,14 @@
+id,operator,function,classification,gap,killed_by_gap_case,note
+M001,IVD,onlyCopyrightHolder,거부 사유만 다름,존재하지 않는 토큰,—,없는 토큰이면 원본은 ERC721NonexistentToken 으로 변이체는 NotCopyrightHolder 로 거부한다. 허용·거부 판정과 상태는 같다
+M009,HED,mint,검출 누락,발행 이력,G01,발행 시 CopyrightTransferred 를 확인하는 케이스가 없다
+M010,HEA,mint,검출 누락,발행 이력,G01,발행 이벤트의 from·to 순서를 확인하는 케이스가 없다
+M011,HED,mint,검출 누락,발행 이력,G02,발행 시 LicenseTermsUpdated 를 확인하는 케이스가 없다
+M017,IVD,transferCopyright,검출 누락,입력 검증,G04,C 를 0 주소로 넘기는 입력을 확인하는 케이스가 없다
+M024,ASR,setUser,검출 누락,tx.origin 우회,G05,권한 우회(B) 케이스가 revokeUser·transferCopyright 에만 있다
+M050,HED,revokeUser,검출 누락,회수 이력,G03,LicenseRevoked 를 확인하는 케이스가 없다
+M051,HEA,revokeUser,검출 누락,회수 이력,G03,LicenseRevoked 의 formerUser·by 순서를 확인하는 케이스가 없다
+M053,ASR,useContent,검출 누락,tx.origin 우회,G06,컨트랙트를 거친 이용 호출 케이스가 없다
+M056,ASR,useContent,동치,—,—,active != 0 인 분기 안에서는 active 와 _users[tokenId].user 가 같은 값이다
+M058,ASR,useContent,검출 누락,tx.origin 우회,G07,컨트랙트를 거친 이용 호출 케이스가 없다
+M064,IVD,copyrightOf,검출 누락,존재하지 않는 토큰,G08,없는 토큰 조회를 확인하는 케이스가 없다
+M065,IVD,licenseTermsOf,검출 누락,존재하지 않는 토큰,G08,없는 토큰 조회를 확인하는 케이스가 없다

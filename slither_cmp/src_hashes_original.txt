@@ -1,0 +1,5 @@
+2797016bc6ed7ae70de4f5ccf9f75fa49409559b335727bd1a7995e82c38583e *../coubench/src/COURightsV1.sol
+ee814b560d50a64b46b671e92fe1027a0770603bcafc967043c0b2200a02519e *../coubench/src/COURightsV2.sol
+d5d3f2b95721b6c4017552c13524fc1d5dbe541ce15448d3d7c6a02546363776 *../coubench/src/V0Baseline.sol
+32512803fbf5f8a31d5ca728d8bc7aa1dd13529a46ac56dd44a5c3e72ed6693c *../coubench/src/interfaces/ICOURights.sol
+341b019442c45a6d2760a57690bd00052b92d763a39e1034a6891ee413697d44 *../coubench/src/interfaces/IERC4907.sol

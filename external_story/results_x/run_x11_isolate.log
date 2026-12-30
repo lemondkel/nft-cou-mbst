@@ -1,0 +1,13 @@
+Unable to resolve imports:
+with remappings:
+      @create3-deployer/=D:/20261104_coubench/v3_external/story-v1.3.2/lib/create3-deployer/
+      base64-sol/=D:/20261104_coubench/v3_external/story-v1.3.2/node_modules/base64-sol/
+      create3-deployer/=D:/20261104_coubench/v3_external/story-v1.3.2/lib/create3-deployer/
+      erc6551/=D:/20261104_coubench/v3_external/story-v1.3.2/node_modules/erc6551/
+Compiling 174 files with Solc 0.8.26
+Solc 0.8.26 finished in 16.49s
+Compiler run successful with warnings:
+Ran 1 test for D:/20261104_coubench/v3_external/x_tests/test/XExternalCases.t.sol:XExternalCasesTest
+[PASS] test_X11_transientPermission_notCarriedToNextTx() (gas: 349973)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 21.65ms (1.32ms CPU time)
+Ran 1 test suite in 35.87ms (21.65ms CPU time): 1 tests passed, 0 failed, 0 skipped (1 total tests)

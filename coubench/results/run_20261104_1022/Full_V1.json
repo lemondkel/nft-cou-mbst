@@ -1,0 +1,11 @@
+{
+  "approve": "172523",
+  "mint": "120532",
+  "revokeUser": "76607",
+  "setApprovalForAll": "49543",
+  "setLicenseTerms": "34117",
+  "setRoyalty": "50416",
+  "setUser": "54211",
+  "transferCopyright": "32820",
+  "transferFrom_withUser": "58548"
+}

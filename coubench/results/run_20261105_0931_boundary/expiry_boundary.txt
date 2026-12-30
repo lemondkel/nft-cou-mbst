@@ -1,0 +1,26 @@
+Compiling 1 files with Solc 0.8.30
+Solc 0.8.30 finished in 1.85s
+Compiler run successful!
+
+Ran 3 tests for test/ExpiryBoundary.t.sol:ExpiryBoundary
+[PASS] test_boundary_V0() (gas: 1088654)
+Logs:
+  V0 userOf at expires-1: carol(valid)
+  V0 userOf at expires: carol(valid)
+  V0 userOf at expires+1: 0(expired)
+
+[PASS] test_boundary_V1() (gas: 1857672)
+Logs:
+  V1 userOf at expires-1: carol(valid)
+  V1 userOf at expires: 0(expired)
+  V1 userOf at expires+1: 0(expired)
+
+[PASS] test_boundary_V2() (gas: 1888938)
+Logs:
+  V2 userOf at expires-1: carol(valid)
+  V2 userOf at expires: 0(expired)
+  V2 userOf at expires+1: 0(expired)
+
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 834.10µs (858.80µs CPU time)
+
+Ran 1 test suite in 12.88ms (834.10µs CPU time): 3 tests passed, 0 failed, 0 skipped (3 total tests)

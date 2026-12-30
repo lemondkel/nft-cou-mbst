@@ -1,0 +1,11 @@
+defect,threat,slither_v1,slither_detector,policy_test_v1,test_cases
+D-01,T1·SC01,no,,yes,M15|M17|M18|M19|M20|M49
+D-02,T1·SC01,no,,yes,M35|M36|M37|S07
+D-03,T2·SC01,yes,tx-origin(Medium),yes,B01
+D-04,T2·SC01,yes,tx-origin(Medium),yes,B02
+D-05,T3·SC02,no,,yes,S01|S02|S10|E03|E06
+D-06,T3·SC02,no,,yes,S05|S06|S10
+D-07,T4·SC02,no,,yes,M23
+D-08,T5·SC05,no,,yes,V01|V02|V03|V04
+D-09,T6·SC01,no,,yes,E02|E06
+D-10,T6·SC01,no,,yes,E04

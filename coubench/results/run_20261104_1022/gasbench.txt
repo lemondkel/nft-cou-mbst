@@ -1,0 +1,14 @@
+No files changed, compilation skipped
+
+Ran 2 tests for test/GasBench.t.sol:GasBench
+[PASS] test_gas_V0() (gas: 1066006)
+[PASS] test_gas_V2() (gas: 1866255)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 1.48ms (942.70µs CPU time)
+
+Ran 3 tests for test/GasBenchFull.t.sol:GasBenchFull
+[PASS] test_gasFull_V0() (gas: 1172847)
+[PASS] test_gasFull_V1() (gas: 2052062)
+[PASS] test_gasFull_V2() (gas: 2067599)
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 1.81ms (1.45ms CPU time)
+
+Ran 2 test suites in 13.50ms (3.29ms CPU time): 5 tests passed, 0 failed, 0 skipped (5 total tests)

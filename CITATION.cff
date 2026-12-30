@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "이 코드를 사용하면 아래 논문을 인용해 주세요."
+title: "Artifacts for: Model-based security testing of access control and permission-change history in NFT rights-management smart contracts"
+authors:
+  - family-names: Lee
+    given-names: Dujong
+    affiliation: "Graduate School of Virtual Convergence, Sogang University"
+  - family-names: Lee
+    given-names: Kaeun
+    affiliation: "Graduate School of Virtual Convergence, Sogang University"
+  - family-names: Lee
+    given-names: Dong Gi
+    affiliation: "Graduate School of Virtual Convergence, Sogang University"
+  - family-names: Choi
+    given-names: Seungkwan
+    affiliation: "Graduate School of Virtual Convergence, Sogang University"
+license: MIT
+date-released: 2026-11-14
+keywords: [NFT, access control, ERC-4907, OWASP Smart Contract Top 10, model-based security testing, mutation analysis, Foundry]

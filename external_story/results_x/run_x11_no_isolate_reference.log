@@ -1,0 +1,26 @@
+Unable to resolve imports:
+with remappings:
+      @create3-deployer/=D:/20261104_coubench/v3_external/story-v1.3.2/lib/create3-deployer/
+      base64-sol/=D:/20261104_coubench/v3_external/story-v1.3.2/node_modules/base64-sol/
+      create3-deployer/=D:/20261104_coubench/v3_external/story-v1.3.2/lib/create3-deployer/
+      erc6551/=D:/20261104_coubench/v3_external/story-v1.3.2/node_modules/erc6551/
+Compiling 174 files with Solc 0.8.26
+Solc 0.8.26 finished in 16.70s
+Compiler run successful with warnings:
+Ran 1 test for D:/20261104_coubench/v3_external/x_tests/test/XExternalCases.t.sol:XExternalCasesTest
+[FAIL: next call did not revert as expected] test_X11_transientPermission_notCarriedToNextTx() (gas: 420051)
+Logs:
+  Error: a == b not satisfied [uint]
+        Left: 1
+       Right: 0
+Traces:
+  [420051] XExternalCasesTest::test_X11_transientPermission_notCarriedToNextTx()
+Backtrace:
+  at XExternalCasesTest.test_X11_transientPermission_notCarriedToNextTx
+Suite result: FAILED. 0 passed; 1 failed; 0 skipped; finished in 13.36ms (1.39ms CPU time)
+Ran 1 test suite in 75.52ms (13.36ms CPU time): 0 tests passed, 1 failed, 0 skipped (1 total tests)
+Failing tests:
+Encountered 1 failing test in D:/20261104_coubench/v3_external/x_tests/test/XExternalCases.t.sol:XExternalCasesTest
+[FAIL: next call did not revert as expected] test_X11_transientPermission_notCarriedToNextTx() (gas: 420051)
+Encountered a total of 1 failing tests, 0 tests succeeded
+Tip: Run `forge test --rerun` to retry only the 1 failed test

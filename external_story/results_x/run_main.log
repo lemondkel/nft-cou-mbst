@@ -1,0 +1,29 @@
+Unable to resolve imports:
+with remappings:
+      @create3-deployer/=D:/20261104_coubench/v3_external/story-v1.3.2/lib/create3-deployer/
+      base64-sol/=D:/20261104_coubench/v3_external/story-v1.3.2/node_modules/base64-sol/
+      create3-deployer/=D:/20261104_coubench/v3_external/story-v1.3.2/lib/create3-deployer/
+      erc6551/=D:/20261104_coubench/v3_external/story-v1.3.2/node_modules/erc6551/
+Compiling 174 files with Solc 0.8.26
+Solc 0.8.26 finished in 16.22s
+Compiler run successful with warnings:
+Ran 17 tests for D:/20261104_coubench/v3_external/x_tests/test/XExternalCases.t.sol:XExternalCasesTest
+[PASS] test_X01_thirdPartyAttach_reverts() (gas: 186958)
+[PASS] test_X02_ownerAttach_allowed_oneEvent() (gas: 342373)
+[PASS] test_X03_delegateWithFuncAllow_attach_allowed() (gas: 427697)
+[PASS] test_X04_delegateOtherFunction_reverts() (gas: 257494)
+[PASS] test_X05_revokedToDeny_reverts() (gas: 296088)
+[PASS] test_X06_afterNftTransfer_delegate_reverts() (gas: 301924)
+[PASS] test_X07_afterNftTransfer_oldOwner_reverts() (gas: 211671)
+[PASS] test_X08_nftReturned_oldDelegate_allowed() (gas: 459091)
+[PASS] test_X09_thirdPartySetPermission_reverts() (gas: 94573)
+[PASS] test_X10_delegateRedelegatesViaExecute_allowed() (gas: 582021)
+[PASS] test_X12_nonTransferableToken_holderTransfer_reverts() (gas: 810696)
+[PASS] test_X13_afterTokenTransfer_oldHolderDerivative_reverts() (gas: 1245576)
+[PASS] test_X14_disabledLicense_mint_reverts() (gas: 776575)
+[PASS] test_X15_publicTerms_thirdPartyMint_allowed() (gas: 814670)
+[PASS] test_X16_permissionInvalidatedWithoutPermissionEvent() (gas: 180329)
+[PASS] test_X17_eventArgsMatchState() (gas: 1268090)
+[PASS] test_X18_revokedToken_holderTransfer_reverts() (gas: 1133599)
+Suite result: ok. 17 passed; 0 failed; 0 skipped; finished in 15.45ms (52.47ms CPU time)
+Ran 1 test suite in 17.58ms (15.45ms CPU time): 17 tests passed, 0 failed, 0 skipped (17 total tests)

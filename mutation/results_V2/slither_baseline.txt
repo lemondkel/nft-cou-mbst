@@ -1,0 +1,3 @@
+naming-convention (Informational) @ CREATOR_ROLE x1
+timestamp (Low) @ _activeUser x1
+timestamp (Low) @ setUser x1

@@ -1,0 +1,19 @@
+id,story_expected,actual,story_match,paper_criterion,paper_verdict,evidence_grade,run_mode
+X01,reject,reject(AccessController__PermissionDenied),match,reject,satisfied,A,default
+X02,allow+1 LicenseTermsAttached,allow+1 event,match,allow,satisfied,A,default
+X03,allow,allow,match,allow,satisfied,A,default
+X04,reject,reject(PermissionDenied),match,reject,satisfied,A,default
+X05,reject,reject(PermissionDenied),match,reject,satisfied,A,default
+X06,reject,reject(PermissionDenied; permission ABSTAIN),match,reject,satisfied(characterization),B,default
+X07,reject,reject(PermissionDenied),match,reject,satisfied,A,default
+X08,allow(characterization),allow(permission back to ALLOW),match,violation:residual permission,differs:design policy difference(characterization),B,default
+X09,reject,reject(CallerIsNotIPAccountOrOwner),match,reject,satisfied,A/B,default
+X10,allow,allow(PermissionSet 1; G attach ok),match,violation:no re-delegation,differs:design policy difference,A,default
+X11,not carried,not carried(PermissionDenied in next tx),match,not carried,satisfied,A,--isolate
+X12,reject,reject(LicenseToken__NotTransferable),match,reject,satisfied,A/B,default
+X13,reject,reject(CallerAndChildIPNotTokenOwner),match,reject,satisfied,A,default
+X14,reject,reject(LicensingModule__LicenseDisabled),match,reject,satisfied,A/B,default
+X15,allow,allow,match,allow,satisfied,A,default
+X16,no AccessController event on transfer,0 AC events; 1 Transfer; permission ABSTAIN,match,insufficient history,differs(characterization),B,default
+X17,match,match,match,match,satisfied,A,default
+X18,reject,reject(LicenseToken__RevokedLicense),match,reject,satisfied,A/B,default

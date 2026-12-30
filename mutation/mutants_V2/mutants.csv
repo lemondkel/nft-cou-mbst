@@ -1,0 +1,74 @@
+﻿id,operator,function,line,original,mutated
+M001,IVD,onlyCopyrightHolder,37,_requireOwned(tokenId);,(삭제)
+M002,AGD,onlyCopyrightHolder,38,if (msg.sender != _copyright[tokenId]) revert NotCopyrightHolder();,(삭제)
+M003,ASR,onlyCopyrightHolder,38,if (msg.sender != _copyright[tokenId]) revert NotCopyrightHolder();,if (tx.origin != _copyright[tokenId]) revert NotCopyrightHolder();
+M004,ASR,onlyCopyrightHolder,38,if (msg.sender != _copyright[tokenId]) revert NotCopyrightHolder();,if (msg.sender != _users[tokenId].user) revert NotCopyrightHolder();
+M005,ACW,onlyCopyrightHolder,38,if (msg.sender != _copyright[tokenId]) revert NotCopyrightHolder();,if (msg.sender == _copyright[tokenId]) revert NotCopyrightHolder();
+M006,AGD,mint,48,"function mint(uint256 tokenId, string calldata terms) external onlyRole(CREATOR_ROLE) {","function mint(uint256 tokenId, string calldata terms) external {"
+M007,SWD,mint,50,_copyright[tokenId] = msg.sender;,(삭제)
+M008,SWD,mint,51,_terms[tokenId] = terms;,(삭제)
+M009,HED,mint,52,"emit CopyrightTransferred(tokenId, address(0), msg.sender);",(삭제)
+M010,HEA,mint,52,"emit CopyrightTransferred(tokenId, address(0), msg.sender);","emit CopyrightTransferred(tokenId, msg.sender, address(0));"
+M011,HED,mint,53,"emit LicenseTermsUpdated(tokenId, terms);",(삭제)
+M012,AGD,setLicenseTerms,56,"function setLicenseTerms(uint256 tokenId, string calldata terms) external onlyCopyrightHolder(tokenId) {","function setLicenseTerms(uint256 tokenId, string calldata terms) external {"
+M013,SWD,setLicenseTerms,57,_terms[tokenId] = terms;,(삭제)
+M014,HED,setLicenseTerms,58,"emit LicenseTermsUpdated(tokenId, terms);",(삭제)
+M015,HEA,setLicenseTerms,58,"emit LicenseTermsUpdated(tokenId, terms);","emit LicenseTermsUpdated(tokenId, _terms[tokenId]); (기록 전 값)"
+M016,AGD,transferCopyright,61,"function transferCopyright(uint256 tokenId, address to) external onlyCopyrightHolder(tokenId) {","function transferCopyright(uint256 tokenId, address to) external {"
+M017,IVD,transferCopyright,62,if (to == address(0)) revert ZeroAddress();,(삭제)
+M018,SWD,transferCopyright,64,_copyright[tokenId] = to;,(삭제)
+M019,HED,transferCopyright,65,"emit CopyrightTransferred(tokenId, from, to);",(삭제)
+M020,HEA,transferCopyright,65,"emit CopyrightTransferred(tokenId, from, to);","emit CopyrightTransferred(tokenId, to, from);"
+M021,HEA,transferCopyright,65,"emit CopyrightTransferred(tokenId, from, to);","emit CopyrightTransferred(tokenId, from, _copyright[tokenId]); (기록 전 값)"
+M022,AGD,setRoyalty,71,onlyCopyrightHolder(tokenId),(삭제)
+M023,AGD,setUser,81,if (msg.sender != owner) revert NotTokenOwner();,(삭제)
+M024,ASR,setUser,81,if (msg.sender != owner) revert NotTokenOwner();,if (tx.origin != owner) revert NotTokenOwner();
+M025,ASR,setUser,81,if (msg.sender != owner) revert NotTokenOwner();,if (msg.sender != _copyright[tokenId]) revert NotTokenOwner();
+M026,ASR,setUser,81,if (msg.sender != owner) revert NotTokenOwner();,if (msg.sender != _users[tokenId].user) revert NotTokenOwner();
+M027,ACW,setUser,81,if (msg.sender != owner) revert NotTokenOwner();,if (msg.sender == owner) revert NotTokenOwner();
+M028,IVD,setUser,82,if (user == address(0) || user == owner) revert InvalidUser();,(삭제)
+M029,IVD,setUser,82,if (user == address(0) || user == owner) revert InvalidUser();,if (user == owner) revert InvalidUser();
+M030,IVD,setUser,82,if (user == address(0) || user == owner) revert InvalidUser();,if (user == address(0)) revert InvalidUser();
+M031,IVD,setUser,83,if (expires <= block.timestamp) revert InvalidExpires();,(삭제)
+M032,EBS,setUser,83,if (expires <= block.timestamp) revert InvalidExpires();,if (expires < block.timestamp) revert InvalidExpires();
+M033,SWD,setUser,84,"_users[tokenId] = UserInfo(user, expires);",(삭제)
+M034,HED,setUser,85,"emit UpdateUser(tokenId, user, expires);",(삭제)
+M035,HEA,setUser,85,"emit UpdateUser(tokenId, user, expires);","emit UpdateUser(tokenId, expires, user);"
+M036,PRD,delegateUser,90,revert DelegationForbidden();,(삭제)
+M037,AGD,revokeUser,96,if (msg.sender != owner && msg.sender != _copyright[tokenId]) revert NotOwnerOrCopyrightHolder();,(삭제)
+M038,ASR,revokeUser,96,if (msg.sender != owner && msg.sender != _copyright[tokenId]) revert NotOwnerOrCopyrightHolder();,if (tx.origin != owner && tx.origin != _copyright[tokenId]) revert NotOwnerOrCopyrightHolder();
+M039,ASR,revokeUser,96,if (msg.sender != owner && msg.sender != _copyright[tokenId]) revert NotOwnerOrCopyrightHolder();,if (msg.sender != _copyright[tokenId] && msg.sender != _copyright[tokenId]) revert NotOwnerOrCopyrightHolder();
+M040,ASR,revokeUser,96,if (msg.sender != owner && msg.sender != _copyright[tokenId]) revert NotOwnerOrCopyrightHolder();,if (msg.sender != _users[tokenId].user && msg.sender != _copyright[tokenId]) revert NotOwnerOrCopyrightHolder();
+M041,ASR,revokeUser,96,if (msg.sender != owner && msg.sender != _copyright[tokenId]) revert NotOwnerOrCopyrightHolder();,if (msg.sender != owner && msg.sender != owner) revert NotOwnerOrCopyrightHolder();
+M042,ASR,revokeUser,96,if (msg.sender != owner && msg.sender != _copyright[tokenId]) revert NotOwnerOrCopyrightHolder();,if (msg.sender != owner && msg.sender != _users[tokenId].user) revert NotOwnerOrCopyrightHolder();
+M043,ACW,revokeUser,96,if (msg.sender != owner && msg.sender != _copyright[tokenId]) revert NotOwnerOrCopyrightHolder();,if (msg.sender != owner || msg.sender != _copyright[tokenId]) revert NotOwnerOrCopyrightHolder();
+M044,ACW,revokeUser,96,if (msg.sender != owner && msg.sender != _copyright[tokenId]) revert NotOwnerOrCopyrightHolder();,if (msg.sender == owner && msg.sender != _copyright[tokenId]) revert NotOwnerOrCopyrightHolder();
+M045,ACW,revokeUser,96,if (msg.sender != owner && msg.sender != _copyright[tokenId]) revert NotOwnerOrCopyrightHolder();,if (msg.sender != owner && msg.sender == _copyright[tokenId]) revert NotOwnerOrCopyrightHolder();
+M046,IVD,revokeUser,98,if (former == address(0)) revert NoActiveUser();,(삭제)
+M047,RCD,revokeUser,99,delete _users[tokenId];,(삭제)
+M048,HED,revokeUser,100,"emit UpdateUser(tokenId, address(0), 0);",(삭제)
+M049,HEA,revokeUser,100,"emit UpdateUser(tokenId, address(0), 0);","emit UpdateUser(tokenId, 0, address(0));"
+M050,HED,revokeUser,101,"emit LicenseRevoked(tokenId, former, msg.sender);",(삭제)
+M051,HEA,revokeUser,101,"emit LicenseRevoked(tokenId, former, msg.sender);","emit LicenseRevoked(tokenId, msg.sender, former);"
+M052,AGD,useContent,109,if (msg.sender != active) revert UseNotAllowed();,(삭제)
+M053,ASR,useContent,109,if (msg.sender != active) revert UseNotAllowed();,if (tx.origin != active) revert UseNotAllowed();
+M054,ASR,useContent,109,if (msg.sender != active) revert UseNotAllowed();,if (msg.sender != owner) revert UseNotAllowed();
+M055,ASR,useContent,109,if (msg.sender != active) revert UseNotAllowed();,if (msg.sender != _copyright[tokenId]) revert UseNotAllowed();
+M056,ASR,useContent,109,if (msg.sender != active) revert UseNotAllowed();,if (msg.sender != _users[tokenId].user) revert UseNotAllowed();
+M057,ACW,useContent,109,if (msg.sender != active) revert UseNotAllowed();,if (msg.sender == active) revert UseNotAllowed();
+M058,ASR,useContent,110,} else if (msg.sender != owner) {,} else if (tx.origin != owner) {
+M059,ASR,useContent,110,} else if (msg.sender != owner) {,} else if (msg.sender != _copyright[tokenId]) {
+M060,ASR,useContent,110,} else if (msg.sender != owner) {,} else if (msg.sender != active) {
+M061,ASR,useContent,110,} else if (msg.sender != owner) {,} else if (msg.sender != _users[tokenId].user) {
+M062,ACW,useContent,110,} else if (msg.sender != owner) {,} else if (msg.sender == owner) {
+M063,AGD,useContent,111,revert UseNotAllowed();,(삭제)
+M064,IVD,copyrightOf,127,_requireOwned(tokenId);,(삭제)
+M065,IVD,licenseTermsOf,132,_requireOwned(tokenId);,(삭제)
+M066,EBS,_activeUser,149,return block.timestamp < info.expires ? info.user : address(0);,return block.timestamp <= info.expires ? info.user : address(0);
+M067,EXD,_activeUser,149,return block.timestamp < info.expires ? info.user : address(0);,return info.user;
+M068,RCD,_update,155,if (from != to && _users[tokenId].user != address(0)) {,if (from != to || _users[tokenId].user != address(0)) {
+M069,RCD,_update,155,if (from != to && _users[tokenId].user != address(0)) {,if (from == to && _users[tokenId].user != address(0)) {
+M070,RCD,_update,155,if (from != to && _users[tokenId].user != address(0)) {,if (from != to && _users[tokenId].user == address(0)) {
+M071,RCD,_update,156,delete _users[tokenId];,(삭제)
+M072,HED,_update,157,"emit UpdateUser(tokenId, address(0), 0);",(삭제)
+M073,HEA,_update,157,"emit UpdateUser(tokenId, address(0), 0);","emit UpdateUser(tokenId, 0, address(0));"

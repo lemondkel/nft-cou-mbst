@@ -1,0 +1,14 @@
+﻿id,operator,function,line,status,n_failed,failed_cases,first_reason
+M001,IVD,onlyCopyrightHolder,37,survived,0,,
+M009,HED,mint,52,killed,1,TC-G01,one CopyrightTransferred on mint: 0 != 1
+M010,HEA,mint,52,killed,1,TC-G01,from = 0: 0x000000000000000000000000328809bc894f92807417d2dad6b7c998c1afdac6 != 0x00000000000000000000000000000000000000
+M011,HED,mint,53,killed,1,TC-G02,one LicenseTermsUpdated on mint: 0 != 1
+M017,IVD,transferCopyright,62,killed,1,TC-G04,next call did not revert as expected
+M024,ASR,setUser,81,killed,1,TC-G05,next call did not revert as expected
+M050,HED,revokeUser,101,killed,1,TC-G03,one LicenseRevoked: 0 != 1
+M051,HEA,revokeUser,101,killed,1,TC-G03,formerUser: 0x000000000000000000000000328809bc894f92807417d2dad6b7c998c1afdac6 != 0x000000000000000000000000a4d4c1f8a763
+M053,ASR,useContent,109,killed,1,TC-G06,next call did not revert as expected
+M056,ASR,useContent,109,survived,0,,
+M058,ASR,useContent,110,killed,1,TC-G07,next call did not revert as expected
+M064,IVD,copyrightOf,127,killed,1,TC-G08,next call did not revert as expected
+M065,IVD,licenseTermsOf,132,killed,1,TC-G08,next call did not revert as expected

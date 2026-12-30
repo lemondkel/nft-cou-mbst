@@ -1,0 +1,7 @@
+node_modules/
+**/lib/forge-std/
+**/out/
+**/cache/
+**/forge-cache/
+external_story/story-v1.3.2/
+.venv/

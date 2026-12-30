@@ -1,0 +1,44 @@
+1a2,6
+> // 사본: story-v1.3.2/test/foundry/utils/BaseTest.t.sol (커밋 51617212).
+> // 변경: (1) UsersLib(public 함수, 외부 링크 필요) → 같은 로직의 internal 라이브러리 XUsersLib
+> //       (2) 상대 import 경로 → 저장소 루트 기준 경로 (3) 계약 이름 BaseTest → XBaseTest
+> //       (4) setUp 첫 줄: 저장소 배포 스크립트(BroadcastManager)가 쓰는 원본 UsersLib 를 run_x.sh 의 --libraries
+> //           고정 주소에 vm.etch 로 배치 (테스트 폴더가 저장소 밖이라 forge 가 라이브러리 artifact 를 못 찾음). 그 외 동일.
+8c13
+< import { Create3Deployer } from "../../../script/foundry/utils/Create3Deployer.sol";
+---
+> import { Create3Deployer } from "script/foundry/utils/Create3Deployer.sol";
+11c16
+< import { IPAccountRegistry } from "../../../contracts/registries/IPAccountRegistry.sol";
+---
+> import { IPAccountRegistry } from "contracts/registries/IPAccountRegistry.sol";
+14,22c19,28
+< import { DeployHelper } from "../../../script/foundry/utils/DeployHelper.sol";
+< import { LicensingHelper } from "./LicensingHelper.t.sol";
+< import { MockERC20 } from "../mocks/token/MockERC20.sol";
+< import { MockERC721 } from "../mocks/token/MockERC721.sol";
+< import { MockRoyaltyPolicyLAP } from "../mocks/policy/MockRoyaltyPolicyLAP.sol";
+< import { Users, UsersLib } from "./Users.t.sol";
+< import { LicenseRegistryHarness } from "../mocks/module/LicenseRegistryHarness.sol";
+< import { MockIPGraph } from "../mocks/MockIPGraph.sol";
+< import { MockArbitrationPolicy } from "../mocks/dispute/MockArbitrationPolicy.sol";
+---
+> import { DeployHelper } from "script/foundry/utils/DeployHelper.sol";
+> import { LicensingHelper } from "test/foundry/utils/LicensingHelper.t.sol";
+> import { MockERC20 } from "test/foundry/mocks/token/MockERC20.sol";
+> import { MockERC721 } from "test/foundry/mocks/token/MockERC721.sol";
+> import { MockRoyaltyPolicyLAP } from "test/foundry/mocks/policy/MockRoyaltyPolicyLAP.sol";
+> import { Users, UsersLib as OrigUsersLib } from "test/foundry/utils/Users.t.sol";
+> import { XUsersLib as UsersLib } from "./XUsersLib.sol";
+> import { LicenseRegistryHarness } from "test/foundry/mocks/module/LicenseRegistryHarness.sol";
+> import { MockIPGraph } from "test/foundry/mocks/MockIPGraph.sol";
+> import { MockArbitrationPolicy } from "test/foundry/mocks/dispute/MockArbitrationPolicy.sol";
+27c33
+< contract BaseTest is Test, DeployHelper, LicensingHelper {
+---
+> contract XBaseTest is Test, DeployHelper, LicensingHelper {
+61a68,69
+>     address internal constant X_USERSLIB_ADDR = 0x000000000000000000000000000000000000A5B5;
+> 
+62a71
+>         vm.etch(X_USERSLIB_ADDR, type(OrigUsersLib).runtimeCode);

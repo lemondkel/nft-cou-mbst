@@ -1,0 +1,71 @@
+TC ID,test,V1,V2,V1 실패 사유
+TC-B01,test_B01_phishing_revoke_viaContract_deny,FAIL,PASS,next call did not revert as expected
+TC-B02,test_B02_phishing_copyright_viaContract_deny,FAIL,PASS,next call did not revert as expected
+TC-E01,test_E01_setUser_emitsOneUpdateUser,PASS,PASS,
+TC-E02,test_E02_revoke_emitsOneUpdateUser,FAIL,PASS,exactly one UpdateUser: 0 != 1
+TC-E03,test_E03_transfer_withU_emitsTransferAndUpdateUser,FAIL,PASS,one UpdateUser on U loss: 0 != 1
+TC-E04,test_E04_terms_eventCarriesNewTerms,FAIL,PASS,event must carry new terms: terms-v1 != terms-v2
+TC-E05,test_E05_copyright_eventArgs,PASS,PASS,
+TC-E06,test_E06_replay_eventsMatchState,FAIL,PASS,U history mismatch: 0x7E09429585169ABA1759346eb6b94C91f3C7203b != 0x0000000000000000000000000000000000000000
+TC-M01,test_M01_mint_C_allow,PASS,PASS,
+TC-M02,test_M02_mint_O_deny,PASS,PASS,
+TC-M03,test_M03_mint_U_deny,PASS,PASS,
+TC-M04,test_M04_mint_G_deny,PASS,PASS,
+TC-M05,test_M05_transfer_C_deny,PASS,PASS,
+TC-M06,test_M06_transfer_O_allow,PASS,PASS,
+TC-M07,test_M07_transfer_U_deny,PASS,PASS,
+TC-M08,test_M08_transfer_G_deny,PASS,PASS,
+TC-M09,test_M09_transfer_approved_allow,PASS,PASS,
+TC-M10,test_M10_transfer_operator_allow,PASS,PASS,
+TC-M11,test_M11_approve_C_deny,PASS,PASS,
+TC-M12,test_M12_approve_O_allow,PASS,PASS,
+TC-M13,test_M13_approve_U_deny,PASS,PASS,
+TC-M14,test_M14_approve_G_deny,PASS,PASS,
+TC-M15,test_M15_setUser_C_deny,FAIL,PASS,next call did not revert as expected
+TC-M16,test_M16_setUser_O_allow,PASS,PASS,
+TC-M17,test_M17_setUser_U_deny,FAIL,PASS,next call did not revert as expected
+TC-M18,test_M18_setUser_G_deny,FAIL,PASS,next call did not revert as expected
+TC-M19,test_M19_setUser_approved_deny,FAIL,PASS,next call did not revert as expected
+TC-M20,test_M20_setUser_operator_deny,FAIL,PASS,next call did not revert as expected
+TC-M21,test_M21_delegate_C_deny,PASS,PASS,
+TC-M22,test_M22_delegate_O_deny,PASS,PASS,
+TC-M23,test_M23_delegate_U_deny,FAIL,PASS,next call did not revert as expected
+TC-M24,test_M24_delegate_G_deny,PASS,PASS,
+TC-M25,test_M25_revoke_C_allow,PASS,PASS,
+TC-M26,test_M26_revoke_O_allow,PASS,PASS,
+TC-M27,test_M27_revoke_U_deny,PASS,PASS,
+TC-M28,test_M28_revoke_G_deny,PASS,PASS,
+TC-M29,test_M29_use_C_deny,PASS,PASS,
+TC-M30,test_M30_use_O_withActiveU_deny,PASS,PASS,
+TC-M31,test_M31_use_U_allow,PASS,PASS,
+TC-M32,test_M32_use_G_deny,PASS,PASS,
+TC-M33,test_M33_use_O_noU_allow,PASS,PASS,
+TC-M34,test_M34_terms_C_allow,PASS,PASS,
+TC-M35,test_M35_terms_O_deny,FAIL,PASS,next call did not revert as expected
+TC-M36,test_M36_terms_U_deny,FAIL,PASS,next call did not revert as expected
+TC-M37,test_M37_terms_G_deny,FAIL,PASS,next call did not revert as expected
+TC-M38,test_M38_copyright_C_allow,PASS,PASS,
+TC-M39,test_M39_copyright_O_deny,PASS,PASS,
+TC-M40,test_M40_copyright_U_deny,PASS,PASS,
+TC-M41,test_M41_copyright_G_deny,PASS,PASS,
+TC-M42,test_M42_royalty_C_allow,PASS,PASS,
+TC-M43,test_M43_royalty_O_deny,PASS,PASS,
+TC-M44,test_M44_royalty_U_deny,PASS,PASS,
+TC-M45,test_M45_royalty_G_deny,PASS,PASS,
+TC-M46,test_M46_views_G_allow,PASS,PASS,
+TC-M47,test_M47_approve_approved_deny,PASS,PASS,
+TC-M48,test_M48_approve_operator_allow,PASS,PASS,
+TC-M49,test_M49_operatorOfG_noTokenRights,FAIL,PASS,next call did not revert as expected
+TC-M50,test_M50_operatorOfApproved_noTokenRights,PASS,PASS,
+TC-S01,test_S01_transfer_clearsU_keepsC,FAIL,PASS,U must vanish: 0xA4d4c1f8a763Ef6a0140D04291eCEef913Ffc272 != 0x0000000000000000000000000000000000000000
+TC-S02,test_S02_transfer_oldU_cannotUse,FAIL,PASS,next call did not revert as expected
+TC-S03,test_S03_transfer_oldO_and_delegates_lose_power,PASS,PASS,
+TC-S04,test_S04_revoke_blocksU_immediately,PASS,PASS,
+TC-S05,test_S05_expire_blocksU,FAIL,PASS,next call did not revert as expected
+TC-S06,test_S06_expire_O_canUseAgain,FAIL,PASS,UseNotAllowed()
+TC-S07,test_S07_copyrightTransfer_movesC_only,FAIL,PASS,next call did not revert as expected
+TC-S08,test_S08_newOwner_setsNewU,PASS,PASS,
+TC-V01,test_V01_setUser_pastExpires_deny,FAIL,PASS,next call did not revert as expected
+TC-V02,test_V02_setUser_nowExpires_deny,FAIL,PASS,next call did not revert as expected
+TC-V03,test_V03_setUser_zeroAddress_deny,FAIL,PASS,next call did not revert as expected
+TC-V04,test_V04_setUser_self_deny,FAIL,PASS,next call did not revert as expected
